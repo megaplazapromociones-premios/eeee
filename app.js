@@ -802,7 +802,7 @@ function mostrarPaso3() {
 
 function enviarWhatsApp() {
 
-    const numeroDestino = "51980524447";
+    const numeroDestino = "51906705428";
 
 
     const plan =
